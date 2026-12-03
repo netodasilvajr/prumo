@@ -5,7 +5,7 @@
 <h1 align="center">Prumo</h1>
 
 <p align="center">
-  Organize seus objetivos de estudo — <strong>mestrado</strong>, <strong>concursos</strong> ou <strong>temas livres</strong>.<br>
+  Organize qualquer objetivo de estudo — <strong>mestrado</strong>, <strong>doutorado</strong>, <strong>concursos</strong>, <strong>provas</strong> ou o que você quiser aprender.<br>
   Sem conta, sem login, funciona sem internet. Seus dados ficam só no seu aparelho.
 </p>
 
@@ -17,16 +17,16 @@
 
 ## O que é
 
-O Prumo é um app para quem está se preparando para alguma coisa e precisa enxergar tudo num
+O Prumo é um app para quem está se preparando para qualquer coisa e precisa enxergar tudo num
 lugar só: prazos, documentos, matérias, leituras, questões e o que fazer em cada semana.
 
-Ele foi pensado para três tipos de objetivo:
+Serve para qualquer objetivo de estudo. Alguns exemplos:
 
-| Tipo | Para quê |
+| Objetivo | O que o Prumo organiza |
 |---|---|
-| **Mestrado** | Instituição, linhas de pesquisa, docentes, idioma, prazos do edital, projeto de pesquisa e contato com orientadores. |
-| **Concurso público** | Edital, cargo, banca, matérias com peso, simulados e revisão espaçada das questões que você errou. |
-| **Tema livre** | Qualquer outro estudo, com uma data-alvo se você quiser. |
+| **Pós-graduação** (mestrado, doutorado, especialização) | Instituição, linhas de pesquisa, docentes, idioma, prazos do edital, projeto de pesquisa e contato com orientadores. |
+| **Concursos e provas** (concurso público, vestibular, OAB, certificações) | Edital, cargo, banca, matérias com peso, simulados e revisão espaçada das questões que você errou. |
+| **Qualquer outro estudo** (um idioma, um curso, um assunto novo) | Metas, leituras, rotina e uma data-alvo, se você quiser. |
 
 ## O que dá para fazer
 
@@ -35,8 +35,8 @@ Ele foi pensado para três tipos de objetivo:
 - **Objetivos** — cadastro, busca e filtros. Com **Importar edital**, você pede a uma IA (como o
   Claude) para resumir o edital, cola o resultado no app e confere cada dado antes de gravar.
 - **Calendário** — todos os prazos, provas e revisões, por mês, por dia ou em lista.
-- **Checklist** — documentos, taxas, cartas e proficiência (mestrado); etapas e matérias do
-  edital, assunto por assunto (concurso).
+- **Checklist** — documentos, taxas, cartas e proficiência (pós-graduação); etapas e matérias
+  do edital, assunto por assunto (concursos e provas).
 - **Planejador** — monta as tarefas de cada semana de trás para frente a partir dos prazos, sem
   passar das horas por semana que você escolher. O que ficar para trás vai para as próximas semanas.
 - **Pesquisa** — versões do projeto de pesquisa, ideias de recorte, feedback e os contatos com
