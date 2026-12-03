@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Versão sem cantos: o iPhone/iPad e o Android arredondam sozinhos (ícones "maskable" e "apple-touch-icon").
+       O desenho fica no centro, dentro da área que nunca é cortada. -->
+  <rect width="512" height="512" fill="#3d5a80"/>
+  <g transform="translate(256 256) scale(.86) translate(-256 -256)">
+    <path d="M206 116h100M256 116v128" fill="none" stroke="#fff" stroke-width="28" stroke-linecap="round"/>
+    <path d="M256 404 206 300C206 268 228 250 256 250S306 268 306 300Z" fill="#fff"/>
+  </g>
+</svg>
